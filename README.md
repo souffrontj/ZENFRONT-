@@ -16,6 +16,14 @@ Focus. Breathe. Create. Be.
 
 Zenfront rethinks the home screen around one idea: your phone should feel calm, not noisy. Instead of a grid of badges competing for attention, Zenfront centers everything on the **Zen Orb** — a living, glassy focal point that holds your most-used apps as orbiting pearls, opens your app drawer with a tap, and adapts its look to the mood you choose.
 
+## Screenshots
+
+| Your home, alive | Everything at a glance | Your news, your way | Search that knows the moment |
+| --- | --- | --- | --- |
+| <img src="screenshots/01_home_1080x1920.jpg" width="200" alt="Your home, alive"> | <img src="screenshots/02_today_1080x1920.jpg" width="200" alt="Everything at a glance"> | <img src="screenshots/03_feed_1080x1920.jpg" width="200" alt="Your news, your way"> | <img src="screenshots/04_search_1080x1920.jpg" width="200" alt="Search that knows the moment"> |
+| Spaces for every part of your day | Apps sorted for you | Soft, organic icons | Place anything, anywhere |
+| <img src="screenshots/09_space_1080x1920.jpg" width="200" alt="Spaces for every part of your day"> | <img src="screenshots/10_drawer_1080x1920.jpg" width="200" alt="Apps sorted for you"> | <img src="screenshots/05_icons_1080x1920.jpg" width="200" alt="Soft, organic icons"> | <img src="screenshots/06_freeform_1080x1920.jpg" width="200" alt="Place anything, anywhere"> |
+
 ## Highlights
 
 - **The Zen Orb** — tap to open the drawer; your favorite apps orbit as pearls you can reach without thinking
