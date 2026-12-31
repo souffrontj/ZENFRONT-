@@ -50,6 +50,6 @@ See [PRIVACY.md](PRIVACY.md).
 
 <div align="center">
 
-*Designed and directed by Jonathan Souffront · Built with AI assistance · Two months in, and just getting started*
+*Designed and directed by Jonathan Souffront*
 
 </div>
